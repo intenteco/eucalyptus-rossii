@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      5.318309783935547,
+      14.500909805297852,
+      5.4640350341796875
+    ],
+    "bounds_min": [
+      -4.775990009307861,
+      0.0,
+      -5.170670032501221
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 29.09950065612793,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.2711598873138428,
+      7.250454902648926,
+      0.1466825008392334
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 64,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 29.09950065612793,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 112256,
+    "vertex_count": 56731,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 1507456,
+    "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-rossii\\dist\\eucalyptus-rossii.10d",
+    "sha256": "d392c74b965e06751113bf727f76d0a25af8bff8c5ca03728d8234a0a6b5cefb"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 330717,
+      "camera_distance_applied": 29.09950065612793,
+      "camera_distance_requested": 29.09950065612793,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.2711598873138428,
+        7.250454902648926,
+        0.1466825008392334
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "dcebc05b77222f49528972cf7632bf06d28e389dfd8f37cad8ca52d3011ff8ab",
+      "width": 2048
+    },
+    {
+      "bytes": 314982,
+      "camera_distance_applied": 29.09950065612793,
+      "camera_distance_requested": 29.09950065612793,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.2711598873138428,
+        7.250454902648926,
+        0.1466825008392334
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "1e52ef893cf2fbee82f0397ca03edcd6c63e0b905a7ea5269f18e7c8b59a38b1",
+      "width": 2048
+    },
+    {
+      "bytes": 312626,
+      "camera_distance_applied": 29.09950065612793,
+      "camera_distance_requested": 29.09950065612793,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.2711598873138428,
+        7.250454902648926,
+        0.1466825008392334
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "aa0f3887eb3c1c78f84b8e49943099666389d6bf5e9734662f331fc274046927",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-25",
+  "slug": "eucalyptus-rossii",
+  "inspected_by_generator": false
+}

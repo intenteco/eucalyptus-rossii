@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "eucalyptus-rossii",
+  "domain": "biosphere",
+  "work_packet": "TW-25",
+  "entity_iri": "https://ecopunk.org/entity/taxa/eucalyptus-rossii",
+  "entry_source": "source/eucalyptus-rossii.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
