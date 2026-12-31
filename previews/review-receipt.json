@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1507456,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-rossii\\dist\\eucalyptus-rossii.10d",
+    "path": "\\/?/<workspace>/eco-intent/eucalyptus-rossii/dist/eucalyptus-rossii.10d",
     "sha256": "d392c74b965e06751113bf727f76d0a25af8bff8c5ca03728d8234a0a6b5cefb"
   },
   "textures": {
