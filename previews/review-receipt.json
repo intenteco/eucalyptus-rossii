@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 29.097742080688477,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1386752,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\eucalyptus-rossii\\subd\\export\\eucalyptus-rossii-pbr.10d",
-    "sha256": "d97641102a611772e0f9a8ad4c7f9899a4acd8ced8a3ded7eb03c775f7749856"
+    "bytes": 1390336,
+    "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-rossii\\dist\\eucalyptus-rossii-pbr.10d",
+    "sha256": "cb5a164bfbb103f0058e2bad27706a5740bfccee516e9973ce1bfecfee34a363"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/eucalyptus-rossii-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-rossii\\dist\\eucalyptus-rossii.hmc",
+    "hmc_sha256": "c9f70629621e412ba4954e8391c8086fecf11ef27e1af753faba863996d4e426",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4915411,
+      "bytes": 711359,
       "camera_distance_applied": 29.097742080688477,
       "camera_distance_requested": 29.097742080688477,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "d66c8b32b0450352e74097fedd29f61e7916c3fea7f9a26bd66256eb74e2dd00",
-      "width": 2048
+      "height": 768,
+      "sha256": "5cdffee05dba8eb72f8619564e2a2bf8562af6aae90b985872a88edbee397215",
+      "width": 768
     },
     {
-      "bytes": 4892443,
+      "bytes": 707988,
       "camera_distance_applied": 29.097742080688477,
       "camera_distance_requested": 29.097742080688477,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "3bd1ec893af62dd2efc90736ea4b85efdc3a2e3a2be89893d5888ed3404abe72",
-      "width": 2048
+      "height": 768,
+      "sha256": "a5903df68db42e6deb9dc810a72782097ec538763a7d777395c1336063c2eac3",
+      "width": 768
     },
     {
-      "bytes": 4904767,
+      "bytes": 709902,
       "camera_distance_applied": 29.097742080688477,
       "camera_distance_requested": 29.097742080688477,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "cc5b5493d0dca9517886357efab307663673bfd96987c5f0f17f31ab792fda00",
-      "width": 2048
+      "height": 768,
+      "sha256": "985136e06b501ec1a3b3159ac27084be4acd537d3f3f583c0c55a2a7c42a2a23",
+      "width": 768
     }
   ]
 }
